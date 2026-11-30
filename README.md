@@ -10,27 +10,6 @@ Whether you're learning cybersecurity, building a home lab, securing cloud infra
 
 > **Discover. Learn. Secure. Repeat.**
 
----
-
-<p align="center">
-
-<a href="https://github.com/YOUR-USERNAME/YOUR-REPO/stargazers">
-<img src="https://img.shields.io/github/stars/YOUR-USERNAME/YOUR-REPO?style=for-the-badge&color=yellow" alt="GitHub stars">
-</a>
-<a href="https://github.com/YOUR-USERNAME/YOUR-REPO/network/members">
-<img src="https://img.shields.io/github/forks/YOUR-USERNAME/YOUR-REPO?style=for-the-badge&color=blue" alt="GitHub forks">
-</a>
-<a href="https://github.com/YOUR-USERNAME/YOUR-REPO/issues">
-<img src="https://img.shields.io/github/issues/YOUR-USERNAME/YOUR-REPO?style=for-the-badge&color=red" alt="GitHub issues">
-</a>
-<a href="https://github.com/YOUR-USERNAME/YOUR-REPO/blob/main/LICENSE">
-<img src="https://img.shields.io/github/license/YOUR-USERNAME/YOUR-REPO?style=for-the-badge&color=green" alt="License">
-</a>
-
-</p>
-
----
-
 ## 🌎 Why SecOps Compass?
 
 Cybersecurity moves fast. New tools, vulnerabilities, platforms, labs, and learning resources appear every day.
