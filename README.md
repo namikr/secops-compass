@@ -367,23 +367,7 @@ This section is dedicated to lesser-known projects, new tools, indie security pr
 
 Contributions are welcome.
 
----
 
-# 🗺️ Roadmap
-
-- [x] Create cybersecurity resource hub
-- [x] Organize resources by security domain
-- [ ] Add more free and open-source tools
-- [ ] Add dedicated IAM resource collection
-- [ ] Add cloud security lab guides
-- [ ] Add practical beginner roadmaps
-- [ ] Add detection engineering resources
-- [ ] Add security automation examples
-- [ ] Add tool comparison matrices
-- [ ] Add community-contributed hidden gems
-- [ ] Add monthly resource discoveries
-
----
 
 # 🤝 Contributing
 
