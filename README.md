@@ -1,6 +1,41 @@
-
-
 # 🛡️ SecOps Compass
+
+<p align="center">
+  <svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-label="SecOps Compass — Discover, Learn, Secure">
+    <defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#07111f"/>
+        <stop offset="1" stop-color="#0d2135"/>
+      </linearGradient>
+      <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#32d4c9"/>
+        <stop offset="1" stop-color="#67e8f9"/>
+      </linearGradient>
+      <filter id="glow">
+        <feGaussianBlur stdDeviation="5" result="blur"/>
+        <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+      </filter>
+    </defs>
+    <rect width="960" height="320" rx="24" fill="url(#bg)"/>
+    <g opacity=".13" stroke="#67e8f9">
+      <path d="M0 80H960M0 160H960M0 240H960M120 0V320M240 0V320M360 0V320M480 0V320M600 0V320M720 0V320M840 0V320"/>
+    </g>
+    <g transform="translate(480 126)">
+      <circle r="82" fill="#0b1a2a" stroke="#67e8f9" stroke-width="3" filter="url(#glow)"/>
+      <circle r="66" fill="none" stroke="#32d4c9" stroke-width="1" stroke-dasharray="5 8"/>
+      <path d="M0-54L18-14L54 0L18 14L0 54L-18 14L-54 0L-18-14Z" fill="url(#cyan)" opacity=".95"/>
+      <path d="M0-54L18-14L0 0Z" fill="#dffcff"/>
+      <circle r="7" fill="#07111f" stroke="#dffcff" stroke-width="2"/>
+    </g>
+    <g text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">
+      <text x="480" y="245" fill="#f8fafc" font-size="44" font-weight="800" letter-spacing="3">SECOPS COMPASS</text>
+      <text x="480" y="282" fill="#67e8f9" font-size="20" font-weight="700" letter-spacing="6">DISCOVER  •  LEARN  •  SECURE</text>
+    </g>
+    <g fill="none" stroke="#32d4c9" stroke-width="2" opacity=".7">
+      <path d="M92 160H398"/><path d="M562 160H868"/><circle cx="92" cy="160" r="5" fill="#32d4c9"/><circle cx="868" cy="160" r="5" fill="#32d4c9"/>
+    </g>
+  </svg>
+</p>
 
 ### The open-source compass for navigating cybersecurity.
 
@@ -433,4 +468,3 @@ Tools listed here may have different licenses, pricing, capabilities, and usage 
 **Discover. Learn. Secure.**
 
 </p>
-
